@@ -41,8 +41,7 @@ bot/
 
 ## Local Setup
 
-1. Create and activate a virtual environment.
-2. Install dependencies:
+1. Create and activate a virtual environment, then install dependencies:
 
 ```bash
 pip install -r requirements.txt
@@ -62,6 +61,14 @@ CHECK_INTERVAL_MINUTES=5
 ```bash
 python -m bot.main
 ```
+
+If you want a one-command startup on Windows that always uses the project virtualenv, use:
+
+```powershell
+.\run_bot.ps1
+```
+
+The script will create `.venv` if needed, install missing requirements, and then launch the bot.
 
 ## Notes
 
